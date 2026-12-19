@@ -5,10 +5,13 @@
 </p>
 
 <p align="center">
-  <a href="https://saahasparasa.com"><img src="https://img.shields.io/badge/Website-saahasparasa.com-0A0A0A?style=flat-square" alt="Website"></a>
   <a href="https://linkedin.com/in/saahasp"><img src="https://img.shields.io/badge/LinkedIn-saahasp-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:saahasparasa@gmail.com"><img src="https://img.shields.io/badge/Email-saahasparasa%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
+
+---
+
+> 🌐 **Check out my website, [saahasparasa.com](https://saahasparasa.com)**, to see more of my projects and experience.
 
 ---
 
@@ -39,8 +42,6 @@ Write or upload SystemVerilog and watch it become gates, then logic cells placed
 | **Systems Programming in C** (18-213) | 64-bit `malloc` (73.2% peak utilization at 12,043 Kops/s), a multithreaded caching HTTP proxy, a Unix shell with job control, and cache-blocked matrix transpose | C, pthreads, x86-64, GDB |
 | **Better Slack** (17-214) | Horizontally scaled chat backend: 2.04× throughput from 1 → 4 replicas, transactional-outbox notifications that survive a replica failure, CI/CD to AWS | Python, FastAPI, PostgreSQL, Docker, AWS |
 | **JARVIS** | Native macOS productivity app that combines Google Tasks, Google Calendar, Canvas, and Apple Reminders, with a durable offline write queue and 185 tests | Swift 6.2, SwiftUI, SQLite |
-
-<sub>Course repos and JARVIS are private (course policy and personal use). I'm happy to walk through them in an interview.</sub>
 
 ---
 
